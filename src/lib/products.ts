@@ -1,0 +1,806 @@
+import { Product, Review, CategoryInfo } from "./types";
+
+export const categories: CategoryInfo[] = [
+  {
+    slug: "abayas",
+    name: "Abayas",
+    description:
+      "Discover our curated collection of elegant abayas — from flowing everyday styles to statement occasion pieces.",
+    image:
+      "https://images.unsplash.com/photo-1590073242678-70ee3fc28e8e?w=800&q=80",
+  },
+  {
+    slug: "hijabs",
+    name: "Hijabs",
+    description:
+      "Premium hijabs in chiffon, jersey, silk, and cotton — soft, breathable, and effortlessly styled.",
+    image:
+      "https://images.unsplash.com/photo-1621184455862-c163dfb30e0f?w=800&q=80",
+  },
+  {
+    slug: "khimars",
+    name: "Khimars",
+    description:
+      "Modest khimar sets crafted for comfort and elegance, perfect for daily wear and special occasions.",
+    image:
+      "https://images.unsplash.com/photo-1583234944037-2845bfa6f2e9?w=800&q=80",
+  },
+  {
+    slug: "dresses",
+    name: "Modest Dresses",
+    description:
+      "Timeless modest dresses designed for every occasion — from casual to formal.",
+    image:
+      "https://images.unsplash.com/photo-1595777457583-95e059d581b8?w=800&q=80",
+  },
+  {
+    slug: "sets",
+    name: "Matching Sets",
+    description:
+      "Complete your look with our coordinated sets — curated for effortless modest styling.",
+    image:
+      "https://images.unsplash.com/photo-1558171813-4c088753af8f?w=800&q=80",
+  },
+  {
+    slug: "accessories",
+    name: "Accessories",
+    description:
+      "Finishing touches that elevate your style — headbands, brooches, jewelry, and more.",
+    image:
+      "https://images.unsplash.com/photo-1611085583191-a3b181a88401?w=800&q=80",
+  },
+];
+
+export const products: Product[] = [
+  {
+    id: "1",
+    slug: "butterfly-embroidered-open-abaya",
+    name: "3D Butterfly Embroidered Open Abaya with Waist Belt",
+    price: 19.9,
+    originalPrice: 99.0,
+    category: "abayas",
+    images: [
+      "https://images.unsplash.com/photo-1590073242678-70ee3fc28e8e?w=600&q=80",
+      "https://images.unsplash.com/photo-1583234944037-2845bfa6f2e9?w=600&q=80",
+    ],
+    colors: ["Black", "Navy"],
+    sizes: ["S", "M", "L", "XL", "XXL"],
+    description:
+      "An exquisite open abaya featuring delicate 3D butterfly embroidery with a matching waist belt. Perfect for special occasions and elegant gatherings.",
+    features: [
+      "3D butterfly embroidery detail",
+      "Matching waist belt included",
+      "Open front cardigan style",
+      "Lightweight premium fabric",
+      "Available in 2 stunning colors",
+    ],
+    badge: "80% OFF",
+    rating: 4.8,
+    reviewCount: 142,
+  },
+  {
+    id: "2",
+    slug: "sunlit-petals-floral-embroidered-abaya",
+    name: "Sunlit Petals Floral Embroidered Abaya — Secret Garden Series",
+    price: 19.9,
+    originalPrice: 159.0,
+    category: "abayas",
+    images: [
+      "https://images.unsplash.com/photo-1583234944037-2845bfa6f2e9?w=600&q=80",
+      "https://images.unsplash.com/photo-1590073242678-70ee3fc28e8e?w=600&q=80",
+    ],
+    colors: ["Dusty Rose", "Sage Green", "Midnight Blue"],
+    sizes: ["S", "M", "L", "XL"],
+    description:
+      "A luxurious hand-embroidered open abaya from our exclusive Secret Garden collection. Features intricate floral embroidery that catches the light beautifully.",
+    features: [
+      "Hand-embroidered floral detail",
+      "Premium lightweight fabric",
+      "Secret Garden collection exclusive",
+      "Elegant flowing silhouette",
+    ],
+    badge: "87% OFF",
+    rating: 4.9,
+    reviewCount: 98,
+  },
+  {
+    id: "3",
+    slug: "ruffle-trim-pleated-maxi-dress",
+    name: "Ruffle Trim Pleated Relaxed Maxi Dress with Waist Tie",
+    price: 39.0,
+    originalPrice: 59.0,
+    category: "dresses",
+    images: [
+      "https://images.unsplash.com/photo-1595777457583-95e059d581b8?w=600&q=80",
+      "https://images.unsplash.com/photo-1583234944037-2845bfa6f2e9?w=600&q=80",
+    ],
+    colors: ["Black", "Burgundy", "Olive", "Navy", "Dusty Pink"],
+    sizes: ["S", "M", "L", "XL", "XXL"],
+    description:
+      "A beautifully pleated maxi dress with delicate ruffle trim and an adjustable waist tie for a flattering silhouette.",
+    features: [
+      "Delicate ruffle trim detail",
+      "Pleated flowing fabric",
+      "Adjustable waist tie",
+      "Relaxed comfortable fit",
+      "5 beautiful color options",
+    ],
+    badge: "34% OFF",
+    rating: 4.7,
+    reviewCount: 215,
+  },
+  {
+    id: "4",
+    slug: "contrast-panel-abaya-balloon-sleeves",
+    name: "Contrast Panel Abaya with Drawstring Detail & Balloon Sleeves",
+    price: 49.0,
+    originalPrice: 69.0,
+    category: "abayas",
+    images: [
+      "https://images.unsplash.com/photo-1590073242678-70ee3fc28e8e?w=600&q=80",
+      "https://images.unsplash.com/photo-1595777457583-95e059d581b8?w=600&q=80",
+    ],
+    colors: ["Black & Cream"],
+    sizes: ["S", "M", "L", "XL"],
+    description:
+      "A modern contrast panel abaya featuring balloon sleeves and a drawstring detail for a contemporary modest look.",
+    features: [
+      "Contrast panel design",
+      "Statement balloon sleeves",
+      "Drawstring waist detail",
+      "Modern modest silhouette",
+    ],
+    badge: "29% OFF",
+    rating: 4.6,
+    reviewCount: 87,
+  },
+  {
+    id: "5",
+    slug: "a-line-trench-shirt-maxi-dress",
+    name: "A-Line Trench Shirt Maxi Dress with Pockets",
+    price: 59.0,
+    originalPrice: 89.0,
+    category: "dresses",
+    images: [
+      "https://images.unsplash.com/photo-1595777457583-95e059d581b8?w=600&q=80",
+      "https://images.unsplash.com/photo-1590073242678-70ee3fc28e8e?w=600&q=80",
+    ],
+    colors: ["Camel", "Black", "Olive", "Dusty Blue"],
+    sizes: ["S", "M", "L", "XL", "XXL"],
+    description:
+      "A versatile A-line trench-style maxi dress with functional pockets. Perfect for everyday modest elegance.",
+    features: [
+      "Trench shirt collar design",
+      "Functional side pockets",
+      "A-line flattering silhouette",
+      "Premium crepe fabric",
+      "4 versatile colors",
+    ],
+    badge: "34% OFF",
+    rating: 4.8,
+    reviewCount: 176,
+  },
+  {
+    id: "6",
+    slug: "pearl-beaded-jacket-pleated-dress-set",
+    name: "Luxury Pearl Beaded Diamond Grid Jacket & Pleated Dress Set",
+    price: 99.0,
+    originalPrice: 159.0,
+    category: "sets",
+    images: [
+      "https://images.unsplash.com/photo-1558171813-4c088753af8f?w=600&q=80",
+      "https://images.unsplash.com/photo-1595777457583-95e059d581b8?w=600&q=80",
+    ],
+    colors: ["Ivory", "Blush", "Black", "Champagne"],
+    sizes: ["S", "M", "L", "XL"],
+    description:
+      "An opulent set featuring a pearl-beaded jacket with diamond grid pattern paired with a flowing pleated dress. Perfect for weddings and special events.",
+    features: [
+      "Genuine pearl bead embellishment",
+      "Diamond grid jacket pattern",
+      "Flowing pleated dress",
+      "2-piece coordinated set",
+      "Event & wedding ready",
+    ],
+    badge: "38% OFF",
+    rating: 4.9,
+    reviewCount: 64,
+  },
+  {
+    id: "7",
+    slug: "rose-garden-embroidered-open-abaya",
+    name: "3D Rose Garden Embroidered Open Abaya",
+    price: 19.9,
+    originalPrice: 99.0,
+    category: "abayas",
+    images: [
+      "https://images.unsplash.com/photo-1583234944037-2845bfa6f2e9?w=600&q=80",
+      "https://images.unsplash.com/photo-1590073242678-70ee3fc28e8e?w=600&q=80",
+    ],
+    colors: ["Emerald"],
+    sizes: ["S", "M", "L", "XL"],
+    description:
+      "A stunning open abaya adorned with 3D-style rose garden embroidery. This piece brings the beauty of nature to your modest wardrobe.",
+    features: [
+      "3D rose garden embroidery",
+      "Open front design",
+      "Premium lightweight fabric",
+      "Elegant flowing length",
+    ],
+    badge: "80% OFF",
+    rating: 4.7,
+    reviewCount: 203,
+  },
+  {
+    id: "8",
+    slug: "chiffon-ruffle-gown-tie-back",
+    name: "Chiffon Ruffle Gown with Tie-Back | Bell Sleeve Tiered Maxi Dress",
+    price: 34.9,
+    originalPrice: 54.9,
+    category: "dresses",
+    images: [
+      "https://images.unsplash.com/photo-1595777457583-95e059d581b8?w=600&q=80",
+      "https://images.unsplash.com/photo-1558171813-4c088753af8f?w=600&q=80",
+    ],
+    colors: [
+      "Blush",
+      "Sage",
+      "Lavender",
+      "Ivory",
+      "Black",
+      "Burgundy",
+      "Dusty Rose",
+      "Champagne",
+      "Teal",
+      "Mauve",
+      "Slate",
+    ],
+    sizes: ["S", "M", "L", "XL", "XXL"],
+    description:
+      "A romantic chiffon gown with cascading ruffles, tie-back detail, and bell sleeves. Available in 11 gorgeous colors.",
+    features: [
+      "Cascading ruffle tiers",
+      "Elegant tie-back detail",
+      "Bell sleeves",
+      "Lightweight chiffon fabric",
+      "11 stunning color options",
+    ],
+    badge: "36% OFF",
+    rating: 4.8,
+    reviewCount: 312,
+  },
+  {
+    id: "9",
+    slug: "haute-couture-rhinestone-cape-abaya",
+    name: "Cape Abaya — Haute Couture Heavy Rhinestone Abaya",
+    price: 79.0,
+    originalPrice: 99.0,
+    category: "abayas",
+    images: [
+      "https://images.unsplash.com/photo-1590073242678-70ee3fc28e8e?w=600&q=80",
+      "https://images.unsplash.com/photo-1583234944037-2845bfa6f2e9?w=600&q=80",
+    ],
+    colors: ["Black", "Navy", "Burgundy", "Forest Green", "Charcoal", "Plum"],
+    sizes: ["S", "M", "L", "XL", "XXL"],
+    description:
+      "A show-stopping cape abaya encrusted with rhinestones. This haute couture piece commands attention at any event.",
+    features: [
+      "Heavy rhinestone embellishment",
+      "Dramatic cape design",
+      "Haute couture quality",
+      "Premium nida fabric",
+      "6 luxurious colors",
+    ],
+    badge: "20% OFF",
+    rating: 4.9,
+    reviewCount: 89,
+  },
+  {
+    id: "10",
+    slug: "satin-abaya-diamond-tassel-belt",
+    name: "Satin Abaya with Matching Belt Made of Diamond Tassel",
+    price: 58.0,
+    originalPrice: 80.0,
+    category: "abayas",
+    images: [
+      "https://images.unsplash.com/photo-1583234944037-2845bfa6f2e9?w=600&q=80",
+      "https://images.unsplash.com/photo-1590073242678-70ee3fc28e8e?w=600&q=80",
+    ],
+    colors: ["Black", "Emerald", "Burgundy", "Royal Blue", "Champagne"],
+    sizes: ["S", "M", "L", "XL", "XXL"],
+    description:
+      "A luxurious satin abaya paired with a diamond tassel belt. The rich satin fabric drapes beautifully for an elegant silhouette.",
+    features: [
+      "Premium satin fabric",
+      "Diamond tassel belt included",
+      "Elegant draping",
+      "Matching hijab available",
+      "5 rich colors",
+    ],
+    badge: "28% OFF",
+    rating: 4.8,
+    reviewCount: 445,
+  },
+  {
+    id: "11",
+    slug: "luxury-satin-4-piece-abaya-set",
+    name: "Luxury Satin Modest Abaya Set 4-Piece — Open Abaya, Top, Pants & Hijab",
+    price: 59.0,
+    originalPrice: 79.0,
+    category: "sets",
+    images: [
+      "https://images.unsplash.com/photo-1558171813-4c088753af8f?w=600&q=80",
+      "https://images.unsplash.com/photo-1595777457583-95e059d581b8?w=600&q=80",
+    ],
+    colors: ["Black", "Sage", "Dusty Rose", "Caramel", "Navy"],
+    sizes: ["S", "M", "L", "XL"],
+    description:
+      "A complete 4-piece satin set including an open abaya, inner top, wide-leg pants, and matching hijab. Everything you need for a polished look.",
+    features: [
+      "4-piece complete set",
+      "Luxurious satin fabric",
+      "Open abaya cardigan",
+      "Wide-leg pants",
+      "Matching hijab included",
+    ],
+    badge: "25% OFF",
+    rating: 4.7,
+    reviewCount: 167,
+  },
+  {
+    id: "12",
+    slug: "candy-color-pleated-abaya",
+    name: "Candy Color Pleated Abaya — Essential Basic Dress",
+    price: 29.9,
+    originalPrice: 49.9,
+    category: "abayas",
+    images: [
+      "https://images.unsplash.com/photo-1590073242678-70ee3fc28e8e?w=600&q=80",
+      "https://images.unsplash.com/photo-1595777457583-95e059d581b8?w=600&q=80",
+    ],
+    colors: [
+      "Black",
+      "Blush",
+      "Sage",
+      "Lavender",
+      "Sky Blue",
+      "Peach",
+      "Mint",
+      "Dusty Rose",
+      "Cream",
+    ],
+    sizes: ["S", "M", "L", "XL", "XXL"],
+    description:
+      "A versatile pleated abaya in a rainbow of candy colors. This everyday essential is comfortable, stylish, and effortlessly elegant.",
+    features: [
+      "Beautiful pleated detail",
+      "Lightweight breathable fabric",
+      "9 gorgeous colors",
+      "Everyday essential",
+      "Relaxed comfortable fit",
+    ],
+    badge: "40% OFF",
+    rating: 4.6,
+    reviewCount: 523,
+  },
+  {
+    id: "13",
+    slug: "pearl-cape-sleeve-evening-dress",
+    name: "Elegant Pearl Embellished Cape Sleeve Evening Dress",
+    price: 99.0,
+    originalPrice: 119.0,
+    category: "dresses",
+    images: [
+      "https://images.unsplash.com/photo-1595777457583-95e059d581b8?w=600&q=80",
+      "https://images.unsplash.com/photo-1558171813-4c088753af8f?w=600&q=80",
+    ],
+    colors: ["Black", "Ivory", "Burgundy", "Navy", "Champagne", "Forest Green"],
+    sizes: ["S", "M", "L", "XL"],
+    description:
+      "An elegant evening dress featuring pearl embellishments and dramatic cape sleeves. Designed for unforgettable moments.",
+    features: [
+      "Pearl embellishment",
+      "Dramatic cape sleeves",
+      "Evening & event ready",
+      "Premium heavy fabric",
+      "6 elegant colors",
+    ],
+    badge: "17% OFF",
+    isNew: true,
+    rating: 4.9,
+    reviewCount: 34,
+  },
+  {
+    id: "14",
+    slug: "chiffon-hijab-set",
+    name: "Premium Chiffon Hijab Set — Soft & Lightweight",
+    price: 20.0,
+    category: "hijabs",
+    images: [
+      "https://images.unsplash.com/photo-1621184455862-c163dfb30e0f?w=600&q=80",
+      "https://images.unsplash.com/photo-1583234944037-2845bfa6f2e9?w=600&q=80",
+    ],
+    colors: [
+      "Dusty Pink",
+      "Black",
+      "White",
+      "Navy",
+      "Sage",
+      "Mauve",
+      "Caramel",
+      "Burgundy",
+    ],
+    sizes: ["One Size"],
+    description:
+      "Our bestselling chiffon hijab in a range of beautiful colors. Lightweight, breathable, and perfect for everyday wear.",
+    features: [
+      "Premium chiffon fabric",
+      "Lightweight & breathable",
+      "Non-slip texture",
+      "Easy to style",
+      "8 versatile colors",
+    ],
+    rating: 4.7,
+    reviewCount: 892,
+  },
+  {
+    id: "15",
+    slug: "lace-trim-rayon-hijab",
+    name: "Lace Trim Rayon Hijab Scarf",
+    price: 9.9,
+    originalPrice: 19.9,
+    category: "hijabs",
+    images: [
+      "https://images.unsplash.com/photo-1621184455862-c163dfb30e0f?w=600&q=80",
+      "https://images.unsplash.com/photo-1583234944037-2845bfa6f2e9?w=600&q=80",
+    ],
+    colors: ["White", "Black", "Dusty Pink", "Sage", "Lavender", "Cream", "Mauve"],
+    sizes: ["One Size"],
+    description:
+      "A delicate rayon hijab scarf with beautiful lace trim. Soft to the touch and elegantly detailed.",
+    features: [
+      "Delicate lace trim",
+      "Soft rayon fabric",
+      "Breathable & lightweight",
+      "7 beautiful colors",
+    ],
+    badge: "50% OFF",
+    rating: 4.5,
+    reviewCount: 234,
+  },
+  {
+    id: "16",
+    slug: "wool-blend-jersey-hijab",
+    name: "Cloud Soft Wool Blend Jersey Hijab",
+    price: 19.9,
+    originalPrice: 29.9,
+    category: "hijabs",
+    images: [
+      "https://images.unsplash.com/photo-1621184455862-c163dfb30e0f?w=600&q=80",
+      "https://images.unsplash.com/photo-1590073242678-70ee3fc28e8e?w=600&q=80",
+    ],
+    colors: ["Oatmeal", "Charcoal", "Camel", "Black"],
+    sizes: ["One Size"],
+    description:
+      "Ultra-soft wool blend jersey hijab that feels like a cloud. Perfect for cooler weather while maintaining breathability.",
+    features: [
+      "Wool blend jersey fabric",
+      "Ultra-soft cloud-like feel",
+      "Warm yet breathable",
+      "Easy stretch & drape",
+    ],
+    badge: "33% OFF",
+    rating: 4.8,
+    reviewCount: 156,
+  },
+  {
+    id: "17",
+    slug: "elegant-crepe-abaya-khimar-set",
+    name: "Elegant 2-Piece Crepe Abaya & Khimar Set",
+    price: 46.0,
+    originalPrice: 62.0,
+    category: "khimars",
+    images: [
+      "https://images.unsplash.com/photo-1583234944037-2845bfa6f2e9?w=600&q=80",
+      "https://images.unsplash.com/photo-1590073242678-70ee3fc28e8e?w=600&q=80",
+    ],
+    colors: ["Black", "Navy", "Charcoal", "Burgundy", "Forest Green", "Plum", "Camel"],
+    sizes: ["S", "M", "L", "XL"],
+    description:
+      "A beautifully coordinated 2-piece set featuring a crepe abaya with matching khimar. Designed for comfort and modesty.",
+    features: [
+      "2-piece coordinated set",
+      "Premium crepe fabric",
+      "Matching khimar included",
+      "Comfortable relaxed fit",
+      "7 elegant colors",
+    ],
+    badge: "26% OFF",
+    rating: 4.7,
+    reviewCount: 198,
+  },
+  {
+    id: "18",
+    slug: "crepe-abaya-umrah-pockets",
+    name: "Crepe Abaya with Secure Pockets for Umrah",
+    price: 39.9,
+    originalPrice: 59.9,
+    category: "abayas",
+    images: [
+      "https://images.unsplash.com/photo-1590073242678-70ee3fc28e8e?w=600&q=80",
+      "https://images.unsplash.com/photo-1583234944037-2845bfa6f2e9?w=600&q=80",
+    ],
+    colors: ["Black", "Dark Navy", "Charcoal", "Dark Brown", "Dark Olive", "Espresso", "Midnight"],
+    sizes: ["S", "M", "L", "XL", "XXL"],
+    description:
+      "Specially designed for Umrah pilgrimage with secure hidden pockets. Comfortable crepe fabric for long days of worship.",
+    features: [
+      "Hidden secure chest pocket",
+      "Side pockets",
+      "Premium crepe fabric",
+      "Designed for Umrah",
+      "Comfortable for long wear",
+    ],
+    badge: "33% OFF",
+    rating: 4.9,
+    reviewCount: 287,
+  },
+  {
+    id: "19",
+    slug: "non-slip-hijab-headband",
+    name: "3D-Printed Non-Slip Hijab Grip Headband",
+    price: 12.9,
+    originalPrice: 28.0,
+    category: "accessories",
+    images: [
+      "https://images.unsplash.com/photo-1611085583191-a3b181a88401?w=600&q=80",
+      "https://images.unsplash.com/photo-1621184455862-c163dfb30e0f?w=600&q=80",
+    ],
+    colors: ["Black", "Nude", "Brown"],
+    sizes: ["One Size"],
+    description:
+      "A revolutionary 3D-printed hijab grip headband that keeps your hijab perfectly in place all day. Breathable and lightweight.",
+    features: [
+      "3D-printed grip technology",
+      "Non-slip design",
+      "Breathable & lightweight",
+      "All-day comfort",
+      "Works with all hijab styles",
+    ],
+    badge: "54% OFF",
+    rating: 4.6,
+    reviewCount: 678,
+  },
+  {
+    id: "20",
+    slug: "islamic-calligraphy-wall-art",
+    name: "Islamic Calligraphy Gold Embossed Wall Art Frame",
+    price: 99.0,
+    originalPrice: 179.0,
+    category: "accessories",
+    images: [
+      "https://images.unsplash.com/photo-1611085583191-a3b181a88401?w=600&q=80",
+      "https://images.unsplash.com/photo-1583234944037-2845bfa6f2e9?w=600&q=80",
+    ],
+    colors: ["Gold", "Silver", "Rose Gold"],
+    sizes: ["30x40cm", "40x60cm", "50x70cm"],
+    description:
+      "Stunning Islamic calligraphy wall art with real gold embossing on premium quality frame. A beautiful addition to any home.",
+    features: [
+      "Real gold embossing",
+      "Premium quality frame",
+      "Islamic calligraphy art",
+      "3 metallic finishes",
+      "3 size options",
+    ],
+    badge: "45% OFF",
+    rating: 4.8,
+    reviewCount: 123,
+  },
+  {
+    id: "21",
+    slug: "relaxed-lantern-sleeves-abaya",
+    name: "Relaxed Fit Lantern Sleeves Crepe Abaya",
+    price: 29.0,
+    originalPrice: 49.0,
+    category: "abayas",
+    images: [
+      "https://images.unsplash.com/photo-1590073242678-70ee3fc28e8e?w=600&q=80",
+      "https://images.unsplash.com/photo-1595777457583-95e059d581b8?w=600&q=80",
+    ],
+    colors: [
+      "Black",
+      "Navy",
+      "Burgundy",
+      "Forest Green",
+      "Charcoal",
+      "Plum",
+      "Teal",
+      "Dusty Rose",
+      "Olive",
+      "Camel",
+    ],
+    sizes: ["S", "M", "L", "XL", "XXL"],
+    description:
+      "A relaxed-fit abaya with beautiful lantern sleeves in premium crepe fabric. Effortlessly elegant for everyday wear.",
+    features: [
+      "Statement lantern sleeves",
+      "Relaxed comfortable fit",
+      "Premium crepe fabric",
+      "10 beautiful colors",
+      "Everyday elegance",
+    ],
+    badge: "41% OFF",
+    rating: 4.7,
+    reviewCount: 334,
+  },
+  {
+    id: "22",
+    slug: "bamboo-jersey-hijab",
+    name: "Premium Bamboo Jersey Hijab — Natural & Breathable",
+    price: 19.9,
+    originalPrice: 39.9,
+    category: "hijabs",
+    images: [
+      "https://images.unsplash.com/photo-1621184455862-c163dfb30e0f?w=600&q=80",
+      "https://images.unsplash.com/photo-1583234944037-2845bfa6f2e9?w=600&q=80",
+    ],
+    colors: ["Black", "Sage", "Dusty Rose", "Cream"],
+    sizes: ["One Size"],
+    description:
+      "Eco-friendly bamboo jersey hijab that is naturally antibacterial and incredibly soft. Perfect for sensitive skin.",
+    features: [
+      "Natural bamboo fabric",
+      "Antibacterial properties",
+      "Ultra-soft texture",
+      "Eco-friendly & sustainable",
+      "4 natural tones",
+    ],
+    badge: "50% OFF",
+    rating: 4.8,
+    reviewCount: 267,
+  },
+  {
+    id: "23",
+    slug: "serenity-khimar-dress-set",
+    name: "Serenity Veil Set — Premium Modal Khimar & Dress Two-Piece Set",
+    price: 69.9,
+    originalPrice: 89.9,
+    category: "khimars",
+    images: [
+      "https://images.unsplash.com/photo-1583234944037-2845bfa6f2e9?w=600&q=80",
+      "https://images.unsplash.com/photo-1595777457583-95e059d581b8?w=600&q=80",
+    ],
+    colors: ["Black", "Dark Navy"],
+    sizes: ["S", "M", "L", "XL"],
+    description:
+      "The Serenity Veil Set features a flowing Modal khimar paired with an elegant dress. Premium Lenzing Modal fabric for unmatched softness.",
+    features: [
+      "Premium Lenzing Modal fabric",
+      "2-piece set",
+      "Flowing khimar design",
+      "Elegant matching dress",
+      "Ultra-soft & breathable",
+    ],
+    badge: "22% OFF",
+    rating: 4.9,
+    reviewCount: 78,
+  },
+  {
+    id: "24",
+    slug: "crystal-floral-bracelet",
+    name: "Handcrafted Crystal Floral Bracelet — Sparkling Statement Jewelry",
+    price: 37.0,
+    originalPrice: 55.0,
+    category: "accessories",
+    images: [
+      "https://images.unsplash.com/photo-1611085583191-a3b181a88401?w=600&q=80",
+      "https://images.unsplash.com/photo-1621184455862-c163dfb30e0f?w=600&q=80",
+    ],
+    colors: ["Gold", "Silver"],
+    sizes: ["One Size"],
+    description:
+      "A handcrafted bracelet featuring sparkling crystal florals. An elegant statement piece for special occasions.",
+    features: [
+      "Handcrafted design",
+      "Sparkling crystal florals",
+      "Statement jewelry piece",
+      "2 metallic options",
+      "Adjustable fit",
+    ],
+    badge: "33% OFF",
+    rating: 4.6,
+    reviewCount: 89,
+  },
+];
+
+export const reviews: Review[] = [
+  {
+    id: "1",
+    author: "Layla A.",
+    rating: 5,
+    date: "March 2026",
+    text: "I received my order today and I am absolutely in love! The fabric quality is incredible and the stitching is flawless. I've already ordered two more in different colors. Jazakallahu khairan for such beautiful modest fashion!",
+    productName: "3D Butterfly Embroidered Open Abaya",
+  },
+  {
+    id: "2",
+    author: "Fatima R.",
+    rating: 5,
+    date: "February 2026",
+    text: "This abaya is stunning! I wore it for my sister's wedding and received so many compliments. The embroidery detail is exquisite and the fabric flows beautifully. It was carefully packaged too — you can feel the love in every detail.",
+    productName: "Sunlit Petals Floral Embroidered Abaya",
+  },
+  {
+    id: "3",
+    author: "Amina K.",
+    rating: 5,
+    date: "January 2026",
+    text: "Best hijab I've ever purchased! It's so soft and lightweight, stays in place all day without any pins. I ordered the dusty pink and sage colors — both are gorgeous. Will definitely be buying more.",
+    productName: "Premium Chiffon Hijab Set",
+  },
+  {
+    id: "4",
+    author: "Sarah M.",
+    rating: 5,
+    date: "April 2026",
+    text: "I bought this for Umrah and it was perfect! The hidden pockets kept my phone and passport safe, and the fabric was comfortable even in the heat. This is a must-have for any pilgrim. May Allah reward you!",
+    productName: "Crepe Abaya with Secure Pockets for Umrah",
+  },
+  {
+    id: "5",
+    author: "Nour H.",
+    rating: 5,
+    date: "March 2026",
+    text: "I'm obsessed with this set! The satin quality is luxurious and the hijab matches perfectly. I wore it to a family gathering and felt so elegant. The sizing was perfect too — true to size.",
+    productName: "Luxury Satin Modest Abaya Set 4-Piece",
+  },
+  {
+    id: "6",
+    author: "Zahra B.",
+    rating: 4,
+    date: "February 2026",
+    text: "Beautiful abaya, ma sha Allah! The pleats are so well done and the color is exactly as shown. My only note is that it runs slightly long for petite sisters, but I had it altered easily. Highly recommend!",
+    productName: "Candy Color Pleated Abaya",
+  },
+  {
+    id: "7",
+    author: "Khadijah O.",
+    rating: 5,
+    date: "April 2026",
+    text: "The wall art is absolutely stunning in my living room. The gold embossing catches the light beautifully and the calligraphy is precise. A meaningful decoration that brings barakah to our home.",
+    productName: "Islamic Calligraphy Gold Embossed Wall Art",
+  },
+  {
+    id: "8",
+    author: "Maryam D.",
+    rating: 5,
+    date: "January 2026",
+    text: "This is the most comfortable abaya I own! The lantern sleeves are so beautiful and the crepe fabric is perfect for all seasons. I have it in 4 colors now. Outstanding quality for the price!",
+    productName: "Relaxed Fit Lantern Sleeves Crepe Abaya",
+  },
+];
+
+export function getProductsByCategory(category: string): Product[] {
+  if (category === "new-arrivals") {
+    return products.filter((p) => p.isNew || products.indexOf(p) > products.length - 8);
+  }
+  if (category === "sale") {
+    return products.filter((p) => p.originalPrice);
+  }
+  return products.filter((p) => p.category === category);
+}
+
+export function getProductBySlug(slug: string): Product | undefined {
+  return products.find((p) => p.slug === slug);
+}
+
+export function getFeaturedProducts(): Product[] {
+  return products.slice(0, 8);
+}
+
+export function getFlashSaleProducts(): Product[] {
+  return products
+    .filter((p) => p.originalPrice && (p.originalPrice - p.price) / p.originalPrice > 0.35)
+    .slice(0, 6);
+}
