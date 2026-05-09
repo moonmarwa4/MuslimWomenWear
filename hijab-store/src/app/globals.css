@@ -1,0 +1,52 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-pink-50: #fdf2f8;
+  --color-pink-100: #fce7f3;
+  --color-pink-200: #fbcfe8;
+  --color-pink-300: #f9a8d4;
+  --color-pink-400: #f472b6;
+  --color-pink-500: #ec4899;
+  --color-pink-600: #db2777;
+  --color-pink-700: #be185d;
+  --color-pink-800: #9d174d;
+  --color-pink-900: #831843;
+  --color-blush: #f8e8e8;
+  --color-dusty-rose: #c48b9f;
+  --color-rose-gold: #b76e79;
+  --color-cream: #fefaf6;
+  --color-warm-gray: #6b5b5b;
+  --font-sans: "Inter", system-ui, -apple-system, sans-serif;
+}
+
+:root {
+  --background: #ffffff;
+  --foreground: #1a1a1a;
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-sans);
+}
+
+@layer utilities {
+  .gradient-pink {
+    background: linear-gradient(135deg, #fdf2f8 0%, #fce7f3 50%, #fbcfe8 100%);
+  }
+
+  .gradient-pink-dark {
+    background: linear-gradient(135deg, #f9a8d4 0%, #ec4899 50%, #db2777 100%);
+  }
+
+  .gradient-hero {
+    background: linear-gradient(135deg, #fdf2f8 0%, #fce7f3 30%, #fbcfe8 60%, #f9a8d4 100%);
+  }
+
+  .text-gradient-pink {
+    background: linear-gradient(135deg, #ec4899, #be185d);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+}
