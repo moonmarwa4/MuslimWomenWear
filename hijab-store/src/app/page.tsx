@@ -1,18 +1,23 @@
 import HeroSection from '@/components/HeroSection';
+import CouponSection from '@/components/CouponSection';
 import FeaturedCollections from '@/components/FeaturedCollections';
-import FeaturesBar from '@/components/FeaturesBar';
-import ProductGrid from '@/components/ProductGrid';
-import { products } from '@/lib/data';
+import PromoBanners from '@/components/PromoBanners';
+import SaleSection from '@/components/SaleSection';
+import TrendBanner from '@/components/TrendBanner';
+import TabbedProducts from '@/components/TabbedProducts';
+import NewsletterSection from '@/components/NewsletterSection';
 
 export default function Home() {
-  const featuredProducts = products.filter((p) => p.featured || p.bestseller);
-
   return (
     <>
       <HeroSection />
-      <FeaturesBar />
+      <CouponSection />
       <FeaturedCollections />
-      <ProductGrid products={featuredProducts} title="Trending Now" />
+      <PromoBanners />
+      <SaleSection />
+      <TrendBanner />
+      <TabbedProducts />
+      <NewsletterSection />
     </>
   );
 }

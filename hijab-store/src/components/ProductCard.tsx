@@ -22,71 +22,106 @@ export default function ProductCard({ product }: ProductCardProps) {
     ? Math.round(((product.originalPrice - product.price) / product.originalPrice) * 100)
     : null;
 
-  return (
-    <Link href={`/products/${product.id}`} className="group block">
-      <div className="relative overflow-hidden rounded-2xl bg-gradient-to-br from-pink-50 to-white border border-pink-100 shadow-sm hover:shadow-lg transition-all duration-300">
-        <div className="relative aspect-[3/4] bg-gradient-to-br from-pink-50 via-pink-100 to-pink-50 flex items-center justify-center overflow-hidden">
-          <div className="w-24 h-24 rounded-full bg-gradient-to-br from-pink-200 to-pink-400 opacity-50 group-hover:scale-110 transition-transform duration-500" />
+  const soldPercent = 30 + Math.floor((product.id.charCodeAt(product.id.length - 1) % 50));
 
-          {product.newArrival && (
-            <span className="absolute top-3 left-3 px-3 py-1 bg-pink-500 text-white text-xs font-medium rounded-full">
-              New
+  return (
+    <div className="group">
+      <Link href={`/products/${product.id}`} className="block">
+        {/* Image */}
+        <div className="relative aspect-[3/4] rounded-lg overflow-hidden bg-gradient-to-br from-pink-50 to-pink-100 mb-3">
+          <div className="absolute inset-0 flex items-center justify-center">
+            <div className="w-20 h-20 rounded-full bg-pink-200/50 group-hover:scale-125 transition-transform duration-500" />
+          </div>
+
+          {/* Badges */}
+          {discount && (
+            <span className="absolute top-2 left-2 px-2 py-1 bg-pink-600 text-white text-[10px] font-bold rounded-sm">
+              {discount}% OFF
+            </span>
+          )}
+          {product.newArrival && !discount && (
+            <span className="absolute top-2 left-2 px-2 py-1 bg-pink-500 text-white text-[10px] font-bold rounded-sm">
+              NEW
             </span>
           )}
           {product.bestseller && (
-            <span className="absolute top-3 left-3 px-3 py-1 bg-rose-gold text-white text-xs font-medium rounded-full">
-              Bestseller
-            </span>
-          )}
-          {discount && (
-            <span className="absolute top-3 right-3 px-3 py-1 bg-pink-600 text-white text-xs font-medium rounded-full">
-              -{discount}%
+            <span className="absolute top-2 right-2 px-2 py-1 bg-pink-800 text-white text-[10px] font-bold rounded-sm">
+              BEST SELLER
             </span>
           )}
 
-          <div className="absolute top-3 right-3 flex flex-col gap-2 opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+          {/* Hover Actions */}
+          <div className="absolute bottom-3 right-3 flex flex-col gap-2 opacity-0 group-hover:opacity-100 transition-opacity duration-200">
             <button
-              className="p-2 rounded-full bg-white/90 text-pink-600 hover:bg-pink-500 hover:text-white transition-colors shadow-sm"
-              aria-label="Add to wishlist"
+              className="p-2 bg-white shadow-md rounded-full text-pink-600 hover:bg-pink-600 hover:text-white transition-colors"
               onClick={(e) => { e.preventDefault(); e.stopPropagation(); }}
+              aria-label="Wishlist"
             >
-              <Heart size={16} />
+              <Heart size={14} />
             </button>
             <button
-              className="p-2 rounded-full bg-white/90 text-pink-600 hover:bg-pink-500 hover:text-white transition-colors shadow-sm"
-              aria-label="Quick add to cart"
+              className="p-2 bg-white shadow-md rounded-full text-pink-600 hover:bg-pink-600 hover:text-white transition-colors"
               onClick={handleQuickAdd}
+              aria-label="Quick add"
             >
-              <ShoppingBag size={16} />
+              <ShoppingBag size={14} />
             </button>
           </div>
         </div>
+      </Link>
 
-        <div className="p-4">
-          <div className="flex items-center gap-1.5 mb-2">
-            {product.colors.slice(0, 4).map((color) => (
-              <span
-                key={color.hex}
-                className="w-3.5 h-3.5 rounded-full border border-gray-200 shadow-sm"
-                style={{ backgroundColor: color.hex }}
-                title={color.name}
-              />
-            ))}
-            {product.colors.length > 4 && (
-              <span className="text-xs text-warm-gray">+{product.colors.length - 4}</span>
-            )}
-          </div>
-          <h3 className="text-sm font-medium text-gray-900 group-hover:text-pink-600 transition-colors line-clamp-1">
+      {/* Product Info */}
+      <div className="px-0.5">
+        <Link href={`/products/${product.id}`}>
+          <h3 className="text-xs sm:text-sm font-medium text-gray-800 line-clamp-2 group-hover:text-pink-600 transition-colors mb-1.5">
             {product.name}
           </h3>
-          <div className="flex items-center gap-2 mt-1">
-            <p className="text-lg font-semibold text-pink-700">${product.price.toFixed(2)}</p>
-            {product.originalPrice && (
-              <p className="text-sm text-gray-400 line-through">${product.originalPrice.toFixed(2)}</p>
-            )}
-          </div>
+        </Link>
+        <div className="flex items-center gap-2 mb-2">
+          <span className="text-sm font-bold text-pink-600">${product.price.toFixed(2)}</span>
+          {product.originalPrice && (
+            <span className="text-xs text-gray-400 line-through">${product.originalPrice.toFixed(2)}</span>
+          )}
         </div>
+
+        {/* Stock Progress Bar */}
+        {(discount || product.bestseller) && (
+          <div className="mb-2">
+            <div className="w-full h-1.5 bg-pink-100 rounded-full overflow-hidden">
+              <div
+                className="h-full bg-gradient-to-r from-pink-400 to-pink-600 rounded-full"
+                style={{ width: `${soldPercent}%` }}
+              />
+            </div>
+            <p className="text-[10px] text-pink-600 font-medium mt-0.5">
+              {soldPercent > 70 ? 'Almost sold out' : `${soldPercent}% sold`}
+            </p>
+          </div>
+        )}
+
+        {/* Color swatches */}
+        <div className="flex items-center gap-1 mb-2">
+          {product.colors.slice(0, 4).map((color) => (
+            <span
+              key={color.hex}
+              className="w-3 h-3 rounded-full border border-gray-200"
+              style={{ backgroundColor: color.hex }}
+              title={color.name}
+            />
+          ))}
+          {product.colors.length > 4 && (
+            <span className="text-[10px] text-gray-400">+{product.colors.length - 4}</span>
+          )}
+        </div>
+
+        {/* Quick Shop */}
+        <button
+          onClick={handleQuickAdd}
+          className="w-full py-2 text-[11px] font-semibold border border-pink-300 text-pink-700 hover:bg-pink-600 hover:text-white hover:border-pink-600 transition-all uppercase tracking-wider"
+        >
+          Quick Shop
+        </button>
       </div>
-    </Link>
+    </div>
   );
 }

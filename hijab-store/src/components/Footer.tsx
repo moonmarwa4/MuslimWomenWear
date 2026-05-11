@@ -1,74 +1,82 @@
-import Link from 'next/link';
 import { Globe, Mail, MessageCircle } from 'lucide-react';
 
 export default function Footer() {
   return (
-    <footer className="bg-pink-50 border-t border-pink-100 mt-auto">
+    <footer className="bg-white border-t border-pink-100 mt-auto">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 lg:py-16">
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 lg:gap-12">
+        <div className="grid grid-cols-2 md:grid-cols-4 gap-8 lg:gap-12">
+          {/* Shipping Info */}
           <div>
-            <h3 className="text-2xl font-bold text-gradient-pink mb-4">MODESTA</h3>
-            <p className="text-sm text-warm-gray leading-relaxed">
-              Elevating modest fashion with elegant designs that celebrate your style and values.
-              Quality craftsmanship meets contemporary aesthetics.
-            </p>
-            <div className="flex gap-4 mt-6">
-              <a href="#" className="p-2 rounded-full bg-pink-100 text-pink-600 hover:bg-pink-200 transition-colors" aria-label="Website">
-                <Globe size={18} />
+            <h4 className="text-xs font-bold uppercase tracking-widest text-gray-900 mb-4">Shipping Info</h4>
+            <ul className="space-y-2.5">
+              <li><a href="#" className="text-sm text-warm-gray hover:text-pink-600 transition-colors">Shipping Policy</a></li>
+              <li><a href="#" className="text-sm text-warm-gray hover:text-pink-600 transition-colors">Delivery Time</a></li>
+              <li><a href="#" className="text-sm text-warm-gray hover:text-pink-600 transition-colors">Returns & Refunds</a></li>
+              <li><a href="#" className="text-sm text-warm-gray hover:text-pink-600 transition-colors">Track Your Order</a></li>
+            </ul>
+          </div>
+
+          {/* Services */}
+          <div>
+            <h4 className="text-xs font-bold uppercase tracking-widest text-gray-900 mb-4">Services</h4>
+            <ul className="space-y-2.5">
+              <li><a href="#" className="text-sm text-warm-gray hover:text-pink-600 transition-colors">Privacy Policy</a></li>
+              <li><a href="#" className="text-sm text-warm-gray hover:text-pink-600 transition-colors">Payment Methods</a></li>
+              <li><a href="#" className="text-sm text-warm-gray hover:text-pink-600 transition-colors">Terms & Conditions</a></li>
+              <li><a href="#" className="text-sm text-warm-gray hover:text-pink-600 transition-colors">Size Guide</a></li>
+            </ul>
+          </div>
+
+          {/* About Us */}
+          <div>
+            <h4 className="text-xs font-bold uppercase tracking-widest text-gray-900 mb-4">About Us</h4>
+            <ul className="space-y-2.5">
+              <li><a href="#" className="text-sm text-warm-gray hover:text-pink-600 transition-colors">Contact Us</a></li>
+              <li><a href="#" className="text-sm text-warm-gray hover:text-pink-600 transition-colors">About MODESTA</a></li>
+              <li><a href="#" className="text-sm text-warm-gray hover:text-pink-600 transition-colors">FAQs</a></li>
+              <li><a href="#" className="text-sm text-warm-gray hover:text-pink-600 transition-colors">Our Story</a></li>
+            </ul>
+          </div>
+
+          {/* Customer Services */}
+          <div>
+            <h4 className="text-xs font-bold uppercase tracking-widest text-gray-900 mb-4">Customer Services</h4>
+            <p className="text-sm text-warm-gray mb-4">support@modesta.com</p>
+            <h5 className="text-xs font-semibold text-gray-900 mb-3">Follow us</h5>
+            <div className="flex gap-3">
+              <a href="#" className="w-8 h-8 rounded-full bg-pink-100 flex items-center justify-center text-pink-600 hover:bg-pink-600 hover:text-white transition-colors" aria-label="Website">
+                <Globe size={14} />
               </a>
-              <a href="#" className="p-2 rounded-full bg-pink-100 text-pink-600 hover:bg-pink-200 transition-colors" aria-label="Email">
-                <Mail size={18} />
+              <a href="#" className="w-8 h-8 rounded-full bg-pink-100 flex items-center justify-center text-pink-600 hover:bg-pink-600 hover:text-white transition-colors" aria-label="Email">
+                <Mail size={14} />
               </a>
-              <a href="#" className="p-2 rounded-full bg-pink-100 text-pink-600 hover:bg-pink-200 transition-colors" aria-label="Message">
-                <MessageCircle size={18} />
+              <a href="#" className="w-8 h-8 rounded-full bg-pink-100 flex items-center justify-center text-pink-600 hover:bg-pink-600 hover:text-white transition-colors" aria-label="Message">
+                <MessageCircle size={14} />
               </a>
             </div>
           </div>
-
-          <div>
-            <h4 className="text-sm font-semibold uppercase tracking-wider text-pink-800 mb-4">Shop</h4>
-            <ul className="space-y-3">
-              <li><Link href="/category/abayas" className="text-sm text-warm-gray hover:text-pink-600 transition-colors">Abayas</Link></li>
-              <li><Link href="/category/modest-dresses" className="text-sm text-warm-gray hover:text-pink-600 transition-colors">Modest Dresses</Link></li>
-              <li><Link href="/category/prayer-wear" className="text-sm text-warm-gray hover:text-pink-600 transition-colors">Prayer Wear</Link></li>
-              <li><Link href="/category/matching-sets" className="text-sm text-warm-gray hover:text-pink-600 transition-colors">Matching Sets</Link></li>
-              <li><Link href="/category/hijabs-accessories" className="text-sm text-warm-gray hover:text-pink-600 transition-colors">Hijabs & Accessories</Link></li>
-            </ul>
-          </div>
-
-          <div>
-            <h4 className="text-sm font-semibold uppercase tracking-wider text-pink-800 mb-4">Help</h4>
-            <ul className="space-y-3">
-              <li><a href="#" className="text-sm text-warm-gray hover:text-pink-600 transition-colors">Size Guide</a></li>
-              <li><a href="#" className="text-sm text-warm-gray hover:text-pink-600 transition-colors">Shipping & Returns</a></li>
-              <li><a href="#" className="text-sm text-warm-gray hover:text-pink-600 transition-colors">FAQ</a></li>
-              <li><a href="#" className="text-sm text-warm-gray hover:text-pink-600 transition-colors">Contact Us</a></li>
-            </ul>
-          </div>
-
-          <div>
-            <h4 className="text-sm font-semibold uppercase tracking-wider text-pink-800 mb-4">Newsletter</h4>
-            <p className="text-sm text-warm-gray mb-4">Subscribe for exclusive offers and new arrivals.</p>
-            <form className="flex gap-2">
-              <input
-                type="email"
-                placeholder="Your email"
-                className="flex-1 px-4 py-2 rounded-full border border-pink-200 bg-white text-sm focus:outline-none focus:ring-2 focus:ring-pink-300 focus:border-transparent"
-              />
-              <button
-                type="submit"
-                className="px-5 py-2 rounded-full bg-pink-500 text-white text-sm font-medium hover:bg-pink-600 transition-colors"
-              >
-                Join
-              </button>
-            </form>
-          </div>
         </div>
 
-        <div className="mt-12 pt-8 border-t border-pink-200 text-center">
-          <p className="text-sm text-warm-gray">
-            &copy; {new Date().getFullYear()} MODESTA. All rights reserved.
-          </p>
+        {/* Payment Methods & Copyright */}
+        <div className="mt-12 pt-8 border-t border-pink-100">
+          <div className="flex flex-col sm:flex-row items-center justify-between gap-4">
+            <div className="flex items-center gap-2">
+              <span className="text-xs text-warm-gray mr-2">We accept</span>
+              <div className="flex gap-2">
+                {['Visa', 'MC', 'PayPal', 'Apple'].map((method) => (
+                  <div
+                    key={method}
+                    className="px-2.5 py-1 border border-gray-200 rounded text-[10px] font-semibold text-gray-600 bg-gray-50"
+                  >
+                    {method}
+                  </div>
+                ))}
+              </div>
+            </div>
+            <p className="text-xs text-warm-gray">
+              &copy; {new Date().getFullYear()} MODESTA. All rights reserved.
+            </p>
+          </div>
         </div>
       </div>
     </footer>
